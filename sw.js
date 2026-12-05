@@ -1,4 +1,4 @@
-const CACHE_NAME = "keigo-library-offline-v106
+const CACHE_NAME = "keigo-library-offline-v107
 ;
 const CORE_ASSETS = [
   "./",
