@@ -17110,7 +17110,7 @@ Thank you for your letter.Loving rabbit</div></details>
 
 </details>
 <details class="kana-group">
-<summary>ま行（3アーティスト / 23曲）</summary>
+<summary>ま行（4アーティスト / 24曲）</summary>
 <!-- 槇原敬之 -->
 <details><summary>槇原敬之</summary>
 <details class="song"><summary>Hungry Spider</summary><div class="lyric">
@@ -18045,6 +18045,68 @@ Woo turu-tutu</div></details>
 '99 BLUE
 きかせてくれよ
 君の歌を</div></details>
+</details>
+<!-- モーニング娘。 -->
+<details class="artist" data-artist="モーニング娘。" data-yomi="もーにんぐむすめ">
+<summary>モーニング娘。</summary>
+<details class="song" data-yomi="らぶましーん"><summary>LOVEマシーン</summary><div class="lyric">Hmm, hmm, hmm
+
+あんたにゃ もったいない (fu-fu-)
+あたしゃ本当 nice body, body, body
+自分で 言う位
+タダじゃない! じゃない?
+
+熱けりゃ 冷ませばいい (フーフー)
+淋しけりゃ every body, body, body
+誰にも わからない (fu-fu-)
+恋愛って いつ火がつくのか
+Dynamite 恋は dynamite
+
+どんなに不景気だって 恋はインフレーション
+こんなに優しくされちゃ みだら
+明るい未来に 就職希望だわ wow, wow, wow
+
+日本の未来は (wow, wow, wow, wow)
+世界がうらやむ (yeah, yeah, yeah, yeah)
+恋をしようじゃないか! (wow, wow, wow, wow)
+Dance! Dancin' all of the night
+
+なんだか もの足りない (fu-fu-)
+どこにいたって 愛してて欲しいわ
+自分で 伝えるの
+恥ずかしいじゃない!
+
+理想の 二人だわ (夫婦)
+憧れよ every body, body, body
+誰しも 気づいてない (fu-fu-)
+恋愛って 夢の落とし穴
+Mystery 恋は mystery
+
+そんなの不自然だって 恋のインサイダー
+それでも上手にされちゃ あらわ
+幸せ来る日も キャンセル待ちなの? Wow, wow, wow
+
+あんたの笑顔は (wow, wow, wow, wow)
+世界がうらやむ (yeah, yeah, yeah, yeah)
+夢があるんじゃないか! (wow, wow, wow, wow)
+Dance! Dancin' all of the night
+
+Love, love, love マシーン (wow, wow, wow, wow)
+Love, love, love ステーション (yeah, yeah, yeah, yeah)
+Love, love, love ファクトリー (wow, wow, wow, wow)
+Love! Love is so wonderful, yeah
+
+日本の未来は (woo, wow, wow, wow)
+世界がうらやむ (yeah, yeah, yeah, yeah)
+恋をしようじゃないか! (woo, wow, wow, wow)
+Dance! Dancin' all of the night
+
+モーニング娘。も (wow, wow, wow, wow)
+あんたもあたしも (yeah, yeah, yeah, yeah)
+みんなも社長さんも (wow, wow, wow, wow)
+Dance! Dancin' all of the night
+
+Loveマシーン</div></details>
 </details>
 </details>
 <!-- ミスチル -->
@@ -25946,7 +26008,7 @@ function setupSearch(){
 
   function checkArtist(artist, word){
     let artistHit = false;
-    const artistName = norm(artist.querySelector(":scope > summary")?.textContent || "");
+    const artistName = norm(artist.querySelector(":scope > summary")?.textContent || "") + norm(artist.getAttribute("data-yomi") || "");
     const songs = Array.from(artist.querySelectorAll(":scope > details.song"));
     songs.forEach(song => {
       const title = norm(song.querySelector(":scope > summary")?.textContent || "");
